@@ -176,3 +176,6 @@ soc-home-lab/
 ## Author
 
 Built as a self-directed, hands-on cybersecurity project to develop practical SOC analyst and detection engineering skills.
+
+Malak Alharbi 
+[LinkedIn](https://www.linkedin.com/in/malak-alharbi-is)
